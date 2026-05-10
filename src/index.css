@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+  --font-mono: "DM Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-forest: #0d2b1f;
+  --color-pine: #1a4a31;
+  --color-emerald: #2d7a52;
+  --color-sage: #5aab7d;
+  --color-mint: #a8d8bb;
+  --color-gold: #c8923a;
+  --color-gold-light: #e8b866;
+  --color-cream: #faf7f0;
+  --color-paper: #f2ede2;
+  --color-ink: #1a1a14;
+  --color-muted: #6b6b58;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-ink font-sans;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display font-bold;
+  }
+}
